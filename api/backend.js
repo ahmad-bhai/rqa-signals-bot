@@ -1,7 +1,7 @@
 // RQA BOT backend (Vercel serverless) -> /r (rewritten to /api/backend.js)
 const crypto = require("crypto");
 
-const SIGNAL_BASE = "https://magic-scripts-live.vercel.app/s";
+const SIGNAL_BASE = "https://ms-qx-api.vercel.app/s";
 const ADMIN_KEY = process.env.ADMIN_KEY || "";
 const APPROVED_ENV = (process.env.APPROVED_IDS || "").split(",").map(s => s.trim()).filter(Boolean);
 const FIREBASE_BASE_URL = "https://rqa-bot-admin-default-rtdb.firebaseio.com";
