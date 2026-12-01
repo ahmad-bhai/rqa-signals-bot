@@ -7,8 +7,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>RQA ADMIN CONTROL</title>
-<link rel="apple-touch-icon" href="https://rqa-signals-bot.vercel.app/logo.png">
-<link rel="shortcut icon" href="https://rqa-signals-bot.vercel.app/logo.png">
+<link rel="apple-touch-icon" href="https://rqa-trading-bot.vercel.app/logo.png">
+<link rel="shortcut icon" href="https://rqa-trading-bot.vercel.app/logo.png">
 <script>
 (function(){var d=matchMedia('(prefers-color-scheme: dark)').matches,r=document.documentElement;
 r.dataset.theme=d?'dark':'light';r.style.colorScheme=d?'dark':'light';
@@ -24,7 +24,7 @@ html,body{background:var(--bg);color:var(--text);font-family:var(--font);-webkit
 body{min-height:100dvh;background-image:radial-gradient(circle at 10% 0%,color-mix(in srgb,var(--orange) 14%,transparent),transparent 40%),radial-gradient(circle at 95% 90%,color-mix(in srgb,var(--gold) 12%,transparent),transparent 40%);background-attachment:fixed;padding:0 16px calc(env(safe-area-inset-bottom) + 32px)}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .ic{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;display:block}
-.logo{border-radius:50%;background:url(https://rqa-signals-bot.vercel.app/logo.png) center/cover,var(--fill);border:2px solid var(--gold);flex:none}
+.logo{border-radius:50%;background:url(https://rqa-trading-bot.vercel.app/logo.png) center/cover,var(--fill);border:2px solid var(--gold);flex:none}
 
 /* Layout */
 .wrap{max-width:1100px;margin:0 auto}
@@ -110,11 +110,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
             <div class="form-grid">
                 <div class="inp-group">
                     <label>Unique 20-Digit ID</label>
-                    <input type="text" id="newUserId" class="inp" maxlength="20" placeholder="e.g. 23183253182315668067">
+                    <input type="text" id="newUserId" class="inp" maxlength="20" placeholder="e.g. 12345678901234567890">
                 </div>
                 <div class="inp-group">
                     <label>User / Client Name</label>
-                    <input type="text" id="newUserName" class="inp" placeholder="e.g. Ahmad Bhai">
+                    <input type="text" id="newUserName" class="inp" placeholder="e.g. Name">
                 </div>
                 <button class="cta" onclick="addUser()"><i class="ic" data-ic="bolt"></i>ADD & ACTIVATE</button>
             </div>
