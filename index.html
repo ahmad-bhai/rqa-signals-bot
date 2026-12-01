@@ -7,8 +7,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>RQA BOT</title>
-<link rel="apple-touch-icon" href="https://rqa-signals-bot.vercel.app/logo.png">
-<link rel="shortcut icon" href="https://rqa-signals-bot.vercel.app/logo.png">
+<link rel="apple-touch-icon" href="https://rqa-trading-bot.vercel.app/logo.png">
+<link rel="shortcut icon" href="https://rqa-trading-bot.vercel.app/logo.png">
 <script>
 (function(){var d=matchMedia('(prefers-color-scheme: dark)').matches,r=document.documentElement;
 r.dataset.theme=d?'dark':'light';r.style.colorScheme=d?'dark':'light';
@@ -24,7 +24,7 @@ html,body{background:var(--bg);color:var(--text);font-family:var(--font);-webkit
 body{min-height:100dvh;background-image:radial-gradient(circle at 10% 0%,color-mix(in srgb,var(--orange) 14%,transparent),transparent 40%),radial-gradient(circle at 95% 90%,color-mix(in srgb,var(--gold) 12%,transparent),transparent 40%);background-attachment:fixed}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .ic{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;display:block}
-.logo{border-radius:50%;background:url(https://rqa-signals-bot.vercel.app/logo.png) center/cover,var(--fill);border:2px solid var(--gold);flex:none}
+.logo{border-radius:50%;background:url(https://rqa-trading-bot.vercel.app/logo.png) center/cover,var(--fill);border:2px solid var(--gold);flex:none}
 .scr{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;overflow-y:auto;padding:calc(env(safe-area-inset-top) + 24px) 20px calc(env(safe-area-inset-bottom) + 24px);background:var(--bg)}
 .col{margin:auto;width:100%;max-width:380px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
 .ttl{font-size:24px;font-weight:800;letter-spacing:2px;color:var(--gold)}
@@ -130,8 +130,8 @@ button.row:active{background:var(--fill)}
   <div class="grp pend" id="pend"><div class="spin"></div>Waiting for admin approval...</div>
   <div class="cl">Contact for approval</div>
   <div class="grp">
-    <a class="row" href="https://rqa-contacts.vercel.app/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><span class="bub"><i data-ic="chat"></i></span><span class="rt"><b>Contact Admin</b><small>@RQA_OFFICIAL</small></span><i class="ic chev" data-ic="chev"></i></a>
-    <a class="row tg" href="https://rqa-contacts.vercel.app/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><span class="bub"><i data-ic="send"></i></span><span class="rt"><b>Join Telegram Channel</b><small>Official updates</small></span><i data-ic="chev" class="chev"></i></a>
+    <a class="row" href="https://rqa-official-contacts.vercel.app/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><span class="bub"><i data-ic="chat"></i></span><span class="rt"><b>Contact Admin</b><small>@RQA_OFFICIAL</small></span><i class="ic chev" data-ic="chev"></i></a>
+    <a class="row tg" href="https://rqa-official-contacts.vercel.app/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><span class="bub"><i data-ic="send"></i></span><span class="rt"><b>Join Telegram Channel</b><small>Official updates</small></span><i data-ic="chev" class="chev"></i></a>
   </div>
   <p class="note">Your device ID and in-app activity are shared with the admin for approval and support.</p>
 </div></div>
@@ -192,7 +192,7 @@ button.row:active{background:var(--fill)}
 const $=id=>document.getElementById(id);
 const ls={g:k=>{try{return localStorage.getItem(k)}catch{return null}},s:(k,v)=>{try{localStorage.setItem(k,v)}catch{}},d:k=>{try{localStorage.removeItem(k)}catch{}}};
 // Full endpoint URL so it works both on same domain and standalone
-const API="https://rqa-signals-bot.vercel.app/r";
+const API="https://rqa-trading-bot.vercel.app/r";
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 
 /* icons */
